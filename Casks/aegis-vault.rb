@@ -1,8 +1,8 @@
 cask "aegis-vault" do
   arch arm: "aarch64"
 
-  version "0.3.2"
-  sha256 "ef919008eacb4adc0fec4ef16fc399aae5a425b39cc5073b4afc545b536d0ce3"
+  version "0.4.0"
+  sha256 "799be1bbf588e0f65debb0e136c4ff343b1c842dc1c95c7ae1690bfea740ed8c"
 
   url "https://github.com/DrXendria/Aegis/releases/download/v#{version}/Aegis_#{version}_#{arch}.dmg"
   name "Aegis Vault"
